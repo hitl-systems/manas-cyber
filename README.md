@@ -7,7 +7,7 @@ security alert or an email, along with a question, and returns the probability o
 You choose the cutoff, so you decide how many misses and how many false alarms your team will accept.
 It runs on a single GPU, inside your own environment.
 
-Model: <https://huggingface.co/hitl-systems/manas-cyber> · Licence: Apache-2.0
+Model: <https://huggingface.co/hitl-systems/manas-cyber> · Licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (free for research and evaluation; commercial use by agreement)
 
 ---
 
